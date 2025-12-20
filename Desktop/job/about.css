@@ -1,0 +1,408 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #ffffff;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: center;
+    border-bottom: 3px solid #E83e8c;
+    box-shadow: 0 2px 10px rgba(232, 62, 140, 0.15);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #4d96c3;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #E83e8c;
+}
+
+/* Empower Section */
+.empower {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.card-container {
+    display: flex;
+    gap: 30px;
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    flex: 1;
+    background: linear-gradient(145deg, #f0A5c3, #ffffff);
+    padding: 32px 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(232, 62, 140, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(77, 150, 195, 0.2);
+}
+
+.card-header i {
+    font-size: 30px;
+    color: #E83e8c;
+}
+
+.card h2 {
+    color: #000000;
+}
+
+.card p {
+    color: #4d96c3;
+}
+
+/* Founder Message */
+.founder-message {
+    padding: 2rem 1rem;
+    background: linear-gradient(120deg, #f0A5c3, #E83e8c);
+    text-align: center;
+    color: #ffffff;
+}
+
+.founder-message h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+.founder-message p {
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #ffffff;
+}
+
+/* Core Values */
+.core {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.values-section {
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.value {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: linear-gradient(145deg, #ffffff, #f0A5c3);
+    padding: 1rem;
+    margin: 1rem auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(232, 62, 140, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.value:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(77, 150, 195, 0.2);
+}
+
+.value i {
+    font-size: 2rem;
+    color: #E83e8c;
+    min-width: 50px;
+}
+
+.value h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.2rem;
+    color: #000000;
+}
+
+.value p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #4d96c3;
+}
+
+@media (min-width: 768px) {
+    .values-section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+        text-align: left;
+    }
+
+    .value {
+        flex: 1 1 250px;
+        max-width: 300px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .value div:first-child {
+        margin-bottom: 1rem;
+    }
+   .card {
+    flex: 1 1 100%; /* stack vertically */
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+    .founder-message h2,
+    .values-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .value {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .value i {
+        font-size: 1.8rem;
+    }
+}
+
+/* Team Section */
+.team {
+    padding: 2rem 1rem;
+    background: linear-gradient(135deg, #f0A5c3, #E83e8c);
+}
+
+.team-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.team h2 {
+    font-size: 2rem;
+    color: #000000;
+    margin: 0;
+}
+
+.team a {
+    padding: 0.5rem 1rem;
+    background-color: #E83e8c;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.team a:hover {
+    background-color: #4d96c3;
+}
+
+.team-leaders {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    width: 100%;
+}
+
+.team-leaders > div {
+    background-color: #ffffff;
+    border: 2px solid #E83e8c;
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    box-shadow: 0 4px 10px rgba(232, 62, 140, 0.15);
+    transition: transform 0.3s;
+}
+
+.team-leaders > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(77, 150, 195, 0.2);
+}
+
+.leader-photo {
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-bottom: 0.5rem;
+}
+
+.leader-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.team h3 {
+    margin: 0.5rem 0 0.2rem 0;
+    font-size: 1.1rem;
+    color: #000000;
+}
+
+.role {
+    font-size: 0.9rem;
+    color: #4d96c3;
+}
+
+/* End Card Section */
+.endCard {
+    background: linear-gradient(135deg, #E83e8c, #f0A5c3);
+    color: #ffffff;
+    text-align: center;
+    padding: 3rem 1rem;
+    border-radius: 20px;
+    margin: 2rem auto;
+    max-width: 800px;
+    box-shadow: 0 12px 25px rgba(232, 62, 140, 0.2);
+}
+
+.endCard h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.endCard p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.endCard button {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #ffffff;
+    color: #E83e8c;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.endCard button:hover {
+    background-color: #4d96c3;
+    color: #ffffff;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    color: #000000;
+}
+.image {
+    position: relative;
+    width: 90%; /* reduced from 100% */
+    /*max-width: 1000px; /* optional max-width */
+    margin: 2rem auto; /* center the image with vertical spacing */
+    overflow: hidden;
+    border-radius: 15px; /* optional rounded corners */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); /* subtle shadow below */
+}
+
+.image img {
+    width: 90%;
+    height: 300px;
+    display: block;
+    object-fit: cover;
+    border-radius: 15px; /* match container */
+}
+
+/* Overlay gradient to improve text readability */
+.image::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to top, rgba(232, 62, 140, 0.6), rgba(240, 165, 195, 0.0));
+    pointer-events: none;
+}
+
+/* Text overlay */
+.image h4,
+.image h2 {
+    position: absolute;
+    left: 20px;
+    color: #19186b;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+    margin: 0;
+}
+
+.image h4 {
+    bottom: 80px; 
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.image h2 {
+    bottom: 40px;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .image {
+        width: 95%;
+    }
+
+    .image h4 {
+        font-size: 1rem;
+        bottom: 60px;
+        left: 15px;
+    }
+
+    .image h2 {
+        font-size: 2rem;
+        bottom: 25px;
+        left: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .image h4 {
+        font-size: 0.9rem;
+        bottom: 50px;
+        left: 10px;
+    }
+
+    .image h2 {
+        font-size: 1.5rem;
+        bottom: 20px;
+        left: 10px;
+    }
+}

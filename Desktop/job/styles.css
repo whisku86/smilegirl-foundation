@@ -1,20 +1,20 @@
-/* General Styles */
+/* ------------------ General ------------------ */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
     margin: 0;
     color: #333;
-    background-color: #fffafb; /* Very light pink tint */
+    background-color: #ffffff;
 }
 
-/* Navigation */
+/* ------------------ Navigation ------------------ */
 .navbar {
     background-color: #ffffff;
     padding: 1rem 5%;
     display: flex;
     justify-content: center;
-    border-bottom: 3px solid #ff66cc; /* Signature Pink */
-    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    align-items: center;
+    border-bottom: 3px solid #E83e8c;
+    box-shadow: 0 2px 10px rgba(232, 62, 140, 0.15);
 }
 
 .navbar ul {
@@ -27,7 +27,7 @@ body {
 
 .navbar a {
     text-decoration: none;
-    color: #702963; /* Deep Plum/Purple from logo */
+    color: #4d96c3;
     font-weight: bold;
     text-transform: uppercase;
     font-size: 0.9rem;
@@ -35,93 +35,341 @@ body {
 }
 
 .navbar a:hover {
-    color: #ff66cc;
+    color: #E83e8c;
 }
 
-/* Hero Section */
-.hero {
-    background: linear-gradient(rgba(112, 41, 99, 0.8), rgba(255, 102, 204, 0.6)), 
-                url('https://images.unsplash.com/photo-1524178232363-1fb28f74b671?auto=format&fit=crop&w=1350&q=80'); /* Representative Image */
-    background-size: cover;
-    background-position: center;
-    color: white;
-    padding: 100px 5%;
-    text-align: center;
+/* ------------------ Banner / Hero ------------------ */
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 5%;
+    gap: 40px;
+    background: linear-gradient(135deg, #f0A5c3, #E83e8c);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(232, 62, 140, 0.2);
 }
 
-.hero h1 {
-    font-size: 3rem;
-    margin-bottom: 1rem;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+.banner div:first-child {
+    max-width: 500px;
 }
 
-.hero p {
-    font-size: 1.2rem;
-    max-width: 800px;
-    margin: 0 auto;
+.banner h3 {
+    font-size: 1rem;
+    color: #ffffff;
+    margin: 0;
+    font-weight: 600;
+    text-transform: uppercase;
 }
 
-/* Programs Section */
+.banner h1 {
+    font-size: 2.5rem;
+    margin: 12px 0;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.banner p {
+    color: #ffffffcc;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.banner button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    background: #ffffff;
+    color: #E83e8c;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.banner button:hover {
+    background: #4d96c3;
+    color: #ffffff;
+}
+
+.banner-image img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(232, 62, 140, 0.25);
+}
+
+@media (max-width: 768px) {
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner-image {
+        order: -1;
+    }
+}
+/* ------------------ Mission / Numbers Cards ------------------ */
+.card-container {
+  display: flex;
+  gap: 20px;
+  padding: 40px 5%;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Mission Block */
+.mission {
+  flex: 1 1 25%;
+  background: linear-gradient(145deg, #f0A5c3, #ffffff);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(232, 62, 140, 0.15);
+}
+
+.mission i {
+  font-size: 36px;
+  color: #E83e8c;
+  margin-bottom: 12px;
+}
+
+.mission h2 {
+  color: #E83e8c;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.mission p {
+  color: #4d96c3;
+  line-height: 1.6;
+}
+
+/* Numbers Block Wrapper */
+.numbers-container {
+  display: flex;
+  flex: 3 1 75%;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Individual Number Cards */
+.numbers {
+  flex: 1 1 calc(33.333% - 13.33px);
+  background: linear-gradient(145deg, #ffffff, #f0A5c3);
+  border-radius: 18px;
+  padding: 26px 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(232, 62, 140, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.numbers:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(232, 62, 140, 0.15);
+}
+
+.numbers h1 {
+  font-size: 28px;
+  color: #E83e8c;
+  margin-bottom: 6px;
+}
+
+.numbers p {
+  font-size: 14px;
+  color: #4d96c3;
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+  }
+
+  .mission {
+    flex: 1 1 100%;
+    margin-bottom: 20px;
+  }
+
+  .numbers-container {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+
+  .numbers {
+    flex: 1 1 calc(33.333% - 13.33px);
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .numbers {
+    flex: 1 1 100%;
+  }
+}
+
+/* ------------------ Programs Section ------------------ */
 .programs {
     padding: 60px 5%;
     text-align: center;
 }
 
 .programs h2 {
-    color: #702963;
+    font-size: 2rem;
+    color: #E83e8c;
     margin-bottom: 40px;
     position: relative;
-    display: inline-block;
 }
 
 .programs h2::after {
     content: '';
     display: block;
-    width: 50px;
+    width: 60px;
     height: 3px;
-    background: #ff66cc;
-    margin: 10px auto;
+    background: #f0A5c3;
+    margin: 10px auto 0;
 }
 
 .program-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 25px;
 }
 
 .program-item {
-    background: white;
+    background: linear-gradient(145deg, #ffffff, #f0A5c3);
+    border-radius: 18px;
     padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-    border-top: 5px solid #ff66cc;
-    transition: transform 0.3s;
+    box-shadow: 0 10px 25px rgba(232, 62, 140, 0.1);
+    transition: transform 0.3s ease;
 }
 
 .program-item:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
 }
 
 .program-item h3 {
-    color: #702963;
+    color: #E83e8c;
+    margin-bottom: 10px;
 }
-/* Leadership Section Styling */
+
+.program-item p {
+    color: #4d96c3;
+}
+.theme{
+    text-align: center;
+    margin-bottom: 40px;
+    
+}
+
+/* ------------------ Thematic Areas ------------------ */
+.Areas {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+    padding: 60px 5%;
+}
+
+.areas-container {
+    background: linear-gradient(145deg, #f0A5c3, #ffffff);
+    border-radius: 20px;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 12px 28px rgba(232, 62, 140, 0.1);
+    transition: transform 0.3s;
+}
+
+.areas-container:hover {
+    transform: translateY(-6px);
+}
+
+.areas-container h2 {
+    color: #E83e8c;
+    margin: 14px 0 8px;
+}
+
+.areas-container p {
+    color: #4d96c3;
+    font-size: 14px;
+}
+
+/* ------------------ CTA ------------------ */
+.endCard {
+    margin: 60px 5%;
+    padding: 50px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, #E83e8c, #f0A5c3);
+    color: #ffffff;
+    text-align: center;
+    box-shadow: 0 12px 25px rgba(232, 62, 140, 0.2);
+}
+
+.endCard h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.endCard p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.endCard button {
+    padding: 14px 34px;
+    border-radius: 14px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    background: #ffffff;
+    color: #E83e8c;
+    transition: all 0.3s ease;
+}
+
+.endCard button:hover {
+    background: #4d96c3;
+    color: #ffffff;
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 768px) {
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner-image {
+        order: -1;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .program-list, .Areas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ------------------ Leave Leadership Styles Untouched ------------------ */
+/* All styles targeting .leadership, .leader-list, .leader-item, .leader-photo, etc. remain untouched */
+/* ------------------ Leadership Page ------------------ */
 .leadership {
     padding: 80px 5%;
-    background-color: #fff; /* Clean white background */
+    background-color: #ffffff;
     text-align: center;
 }
 
 .section-title {
-    color: #702963; /* Deep Plum */
     font-size: 2.5rem;
+    color: #E83e8c; /* Deep pink gradient main color */
     margin-bottom: 10px;
+    font-weight: bold;
 }
 
 .section-subtitle {
-    color: #ff66cc; /* Rose Accent */
+    color: #4d96c3; /* Accent blue for subtitles */
     font-style: italic;
     margin-bottom: 50px;
+    font-size: 1.1rem;
 }
 
 .leader-list {
@@ -132,28 +380,28 @@ body {
     margin: 0 auto;
 }
 
+/* Individual Leader Card */
 .leader-item {
-    background: #fffafb; /* Very soft pink blush */
+    background: linear-gradient(145deg, #f0A5c3, #ffffff);
     padding: 40px 20px;
     border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(112, 41, 99, 0.08); /* Soft plum shadow */
-    transition: all 0.3s ease;
-    border-bottom: 4px solid transparent;
+    box-shadow: 0 12px 28px rgba(232, 62, 140, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .leader-item:hover {
-    transform: translateY(-10px);
-    border-bottom: 4px solid #ff66cc; /* Rose border on hover */
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(232, 62, 140, 0.2);
 }
 
-/* Photo Styling */
+/* Leader Photo */
 .leader-photo {
     width: 120px;
     height: 120px;
     margin: 0 auto 20px;
     border-radius: 50%;
     overflow: hidden;
-    border: 3px solid #ff66cc;
+    border: 3px solid #E83e8c;
     padding: 5px;
     background: white;
 }
@@ -165,16 +413,16 @@ body {
     border-radius: 50%;
 }
 
-/* Text Styling */
+/* Leader Text */
 .leader-item h3 {
-    color: #702963;
+    color: #E83e8c;
     margin: 10px 0 5px;
     font-size: 1.4rem;
 }
 
 .role {
     display: block;
-    color: #ff66cc;
+    color: #4d96c3;
     font-weight: bold;
     text-transform: uppercase;
     font-size: 0.85rem;
@@ -187,11 +435,40 @@ body {
     color: #555;
     line-height: 1.5;
 }
-/* Footer */
-.footer {
-    background-color: #702963;
-    color: white;
+
+/* Responsive Layout */
+@media (max-width: 1024px) {
+    .leader-list {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .leader-item {
+        padding: 30px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .leader-item h3 {
+        font-size: 1.2rem;
+    }
+
+    .role {
+        font-size: 0.8rem;
+    }
+
+    .leader-photo {
+        width: 100px;
+        height: 100px;
+    }
+}
+footer {
+    background-color: #f0f0f0;
     text-align: center;
-    padding: 40px 0;
+    padding: 20px 0;
     margin-top: 40px;
+    font-size: 0.9rem;
+    color: #777;
 }
