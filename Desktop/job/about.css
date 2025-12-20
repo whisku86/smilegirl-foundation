@@ -6,12 +6,13 @@ body {
     background-color: #ffffff;
 }
 
-/* Navigation */
+/* ------------------ Navigation ------------------ */
 .navbar {
     background-color: #ffffff;
     padding: 1rem 5%;
     display: flex;
     justify-content: center;
+    align-items: center;
     border-bottom: 3px solid #E83e8c;
     box-shadow: 0 2px 10px rgba(232, 62, 140, 0.15);
 }
@@ -36,7 +37,6 @@ body {
 .navbar a:hover {
     color: #E83e8c;
 }
-
 /* Empower Section */
 .empower {
     text-align: center;
