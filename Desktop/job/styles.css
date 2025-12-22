@@ -3,7 +3,13 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     color: #333;
-    background-color: #ffffff;
+         background: linear-gradient(
+       135deg,
+        #6b4aa5,
+        #f0a5c3
+
+    );
+
 }
 
 /* ------------------ Navigation ------------------ */
@@ -464,11 +470,122 @@ body {
         height: 100px;
     }
 }
-footer {
-    background-color: #f0f0f0;
+/* ================= FOOTER ================= */
+.site-footer {
+  background: linear-gradient(135deg, #4b1d6b, #702963);
+  color: #ffffff;
+  padding: 60px 5% 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* About */
+.footer-about img {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Links */
+.footer-links h4,
+.footer-contact h4,
+.footer-cta h4 {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: #f0a5c3;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  opacity: 0.9;
+  transition: color 0.3s, opacity 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f0a5c3;
+  opacity: 1;
+}
+
+/* Contact */
+.footer-contact p {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+/* CTA */
+.footer-cta p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.footer-cta button {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: none;
+  background: #ffffff;
+  color: #702963;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-cta button:hover {
+  background: #f0a5c3;
+  color: #ffffff;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
     text-align: center;
-    padding: 20px 0;
-    margin-top: 40px;
-    font-size: 0.9rem;
-    color: #777;
+  }
+
+  .footer-about img {
+    margin: 0 auto 15px;
+  }
+
+  .footer-cta button {
+    width: 100%;
+  }
 }
