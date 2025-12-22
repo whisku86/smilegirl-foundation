@@ -355,9 +355,6 @@ body {
     }
 }
 
-/* ------------------ Leave Leadership Styles Untouched ------------------ */
-/* All styles targeting .leadership, .leader-list, .leader-item, .leader-photo, etc. remain untouched */
-/* ------------------ Leadership Page ------------------ */
 .leadership {
     padding: 80px 5%;
     background-color: #ffffff;
